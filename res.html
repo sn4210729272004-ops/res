@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AL-DAR RESTURANT</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #FDF6EC;/
+        }
+
+
+        .card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border: none;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+        }
+
+
+        .card-img-top {
+            height: 250px;
+            object-fit: cover;
+        }
+
+
+        .navbar {
+            border-bottom: 3px solid #ffc107;
+
+        }
+
+
+        #orderForm {
+            max-width: 600px;
+            margin: auto;
+            padding: 20px;
+            background: #f8f9fa;
+            border-radius: 10px;
+        }
+
+        /* تحسين شكل الخلفية للجزء العلوي */
+        .hero-bg {
+            background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('background.jpg');
+            /* استبدلي background.jpg بصورة خلفية مناسبة للمطعم */
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            height: 60vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+        }
+
+        .card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border: none;
+            background: rgba(255, 255, 255, 0.8);
+            /* خلفية بيضاء شبه شفافة */
+            backdrop-filter: blur(10px);
+            /* تأثير الضبابية */
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand" href="#">AL-DAR RESTURENT</a>
+            <!-- Hamburger button (mobile) -->
+            <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navMenu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <!-- Collapsible menu -->
+            <div class="collapse navbar-collapse" id="navMenu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Menue</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Contact us</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div id="myCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="1000">
+
+
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="1.png" class="d-block w-100" alt="Slide 1">
+            </div>
+            <div class="carousel-item">
+                <img src="2.png" class="d-block w-100" alt="Slide 2">
+            </div>
+            <div class="carousel-item">
+                <img src="3.png" class="d-block w-100" alt="Slide 3">
+            </div>
+        </div>
+
+        <button class="carousel-control-prev" data-bs-target="#myCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+        </button>
+        <button class="carousel-control-next" data-bs-target="#myCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+        </button>
+
+    </div>
+    <div id="about-dishes" class="container my-5 py-4 text-center">
+        <section class="about">
+            <h2 class="display-6 fw-bold">Our Signature Dishes</h2>
+            <hr class="mx-auto" style="width: 50px; border: 2px solid #333;">
+            <p class="lead text-muted">Discover what makes our kitchen special</p>
+        </section>
+    </div>
+
+
+    <div class="container my-5">
+        <div class="row">
+
+            <div class="col-md-4">
+                <div class="card">
+                    <img src="1.png" class="card-img-top" alt="Plate 1">
+                    <div class="card-body">
+                        <h5 class="card-title">Fluffy Breakfast Omelet</h5>
+                        <p class="card-text">A perfectly folded, golden-brown omelet served with a crisp garden salad.
+                            Topped with fresh pomegranate seeds for a refreshing, sweet, and savory balance."</p>
+                        <a href="#" class="btn btn-primary">Order Now</a>
+
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card">
+                    <img src="2.png" class="card-img-top" alt="Plate 2">
+                    <div class="card-body">
+                        <h5 class="card-title">Seared Tenderloin & Garden Rice</h5>
+                        <p class="card-text">Tender, pan-seared medallions served alongside a flavorful, seasoned rice
+                            pilaf tossed with fresh,
+                            vibrant vegetables and finished with a delicate touch of dill..</p>
+                        <a href="#" class="btn btn-primary">Order Now</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card">
+                    <img src="3.png" class="card-img-top" alt="Plate 3">
+                    <div class="card-body">
+                        <h5 class="card-title">Signature Grilled Steak</h5>
+                        <p class="card-text">Premium cuts of perfectly seared steak, served with a rich, savory
+                            reduction sauce.
+                            Accompanied by a golden potato pave and sautéed spinach, crafted for an unforgettable
+                            culinary experience.</p>
+                        <a href="#" class="btn btn-primary">Order Now</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+    <p><b>to request any order</b></p>
+    <form id="orderForm">
+        <div class="mb-3">
+            <label class="form-label">Name</label>
+            <input type="text" class="form-control" placeholder="please enter your name">
+        </div>
+        <div class="mb-3">
+            <label class="form-label">phone number</label>
+            <input type="tel" class="form-control" placeholder="00000000">
+        </div>
+        <div class="mb-3">
+            <label class="form-label">Message</label>
+            <textarea class="form-control" rows="3"></textarea>
+        </div>
+        <button class="btn btn-primary">Submit</button>
+        <div id="successMessage" class="alert alert-success mt-3" style="display: none;">
+            Order sent successfully! We will contact you soon.
+        </div>
+    </form>
+
+
+    <footer class="bg-dark text-white mt-5 py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4">
+                    <h5>Our Restaurant</h5>
+                    <p>Authentic flavors, fresh ingredients, and a passion for great food.</p>
+                </div>
+                <div class="col-md-4">
+                    <h5>Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#" class="text-white text-decoration-none">Home</a></li>
+                        <li><a href="#" class="text-white text-decoration-none">Menu</a></li>
+                        <li><a href="#" class="text-white text-decoration-none">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4">
+                    <h5>Contact Us</h5>
+                    <p>📍 Gaza, Palestine<br>📞 +970 599 000 000</p>
+                </div>
+            </div>
+            <hr>
+            <div class="text-center">
+                <p>&copy; 2026 Our Restaurant. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script>
+        document.getElementById("orderForm").addEventListener("submit", function (event) {
+            event.preventDefault(); // نمنع الصفحة من عمل ريفرش
+            document.getElementById("successMessage").style.display = "block";
+            this.reset();
+        });
+    </script>
+</body>
+
+</html>
